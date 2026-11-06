@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/healthscale_off_white">
+    <ScrollView android:layout_width="0dp" android:layout_height="0dp" android:clipToPadding="false" android:paddingStart="24dp" android:paddingTop="12dp" android:paddingEnd="24dp" android:paddingBottom="20dp" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toTopOf="@id/bottom_navigation" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="44dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Insights" android:textColor="@color/healthscale_ink" android:textSize="30sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="40dp" android:background="@drawable/bg_circle_white" android:gravity="center" android:paddingStart="14dp" android:paddingEnd="14dp" android:text="This month" android:textColor="@color/healthscale_ink" android:textSize="12sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="172dp" android:layout_marginTop="18dp" android:background="@drawable/bg_bmi_card" android:orientation="vertical" android:paddingStart="22dp" android:paddingTop="22dp" android:paddingEnd="22dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="YOUR PROGRESS" android:textColor="@color/healthscale_lime" android:textSize="12sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="−2.2 kg" android:textColor="@color/healthscale_off_white" android:textSize="52sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="A gentle, steady pace. Your BMI of 23.6 sits inside the healthy range." android:textColor="#C3D0CB" android:textSize="14sp" />
+            </LinearLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Highlights" android:textColor="@color/healthscale_ink" android:textSize="17sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="94dp" android:layout_marginTop="10dp" android:background="@drawable/bg_panel_white" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_icon_pale" android:contentDescription="@null" android:padding="11dp" android:src="@drawable/ic_trend" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Steady downward trend" android:textColor="@color/healthscale_ink" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Down 2.2 kg since May 21. Consistency matters more than speed." android:textColor="#61716B" android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="94dp" android:layout_marginTop="10dp" android:background="@drawable/bg_panel_white" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_icon_pale" android:contentDescription="@null" android:padding="10dp" android:src="@drawable/ic_check_circle" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BMI in the healthy range" android:textColor="@color/healthscale_ink" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="23.6 sits between 18.5 and 24.9. Keep the routine that got you here." android:textColor="#61716B" android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Learn more" android:textColor="@color/healthscale_ink" android:textSize="17sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="165dp" android:layout_marginTop="10dp" android:background="@drawable/bg_save_button" android:orientation="vertical" android:paddingStart="20dp" android:paddingTop="18dp" android:paddingEnd="20dp" android:paddingBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GETTING STARTED" android:textColor="#344B3D" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="What BMI means" android:textColor="@color/healthscale_ink" android:textSize="20sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="How it is calculated, what it tells you, and where its limits are." android:textColor="#344B3D" android:textSize="13sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Read more" android:textColor="@color/healthscale_ink" android:textSize="15sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include android:id="@+id/bottom_navigation" layout="@layout/bottom_navigation" android:layout_width="0dp" android:layout_height="64dp" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginBottom="20dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

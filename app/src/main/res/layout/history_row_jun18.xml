@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="71dp" android:gravity="center_vertical" android:orientation="horizontal">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jun 18" android:textColor="@color/healthscale_ink" android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:background="@drawable/bg_pale_green" android:paddingStart="10dp" android:paddingTop="4dp" android:paddingEnd="10dp" android:paddingBottom="4dp" android:text="BMI 23.6 · Healthy" android:textColor="#176543" android:textSize="12sp" android:textStyle="bold" />
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="72.4" android:textColor="@color/healthscale_ink" android:textSize="18sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="kg" android:textColor="#61716B" android:textSize="12sp" android:textStyle="bold" />
+    <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_marginStart="10dp" android:contentDescription="Delete check-in" android:padding="8dp" android:src="@drawable/ic_delete" />
+</LinearLayout>

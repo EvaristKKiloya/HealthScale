@@ -1,0 +1,41 @@
+{
+  "project_info": {
+    "project_number": "456993178600",
+    "firebase_url": "https://bmicalculator-b913d-default-rtdb.firebaseio.com",
+    "project_id": "bmicalculator-b913d",
+    "storage_bucket": "bmicalculator-b913d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456993178600:android:af375a9c7009427b4b9a5d",
+        "android_client_info": {
+          "package_name": "com.techiart.bmicalculator"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "456993178600-nsl53la4ncrjfo73ia97aotup14btjtl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaVRpZWHvmDlvXhmOh96DbgKxNW0ERv8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "456993178600-84qhn5nkgaraav9sr2rjg3ug07avdd9u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-7500172310294063~7372981267"
+    }
+  ],
+  "configuration_version": "1"
+}

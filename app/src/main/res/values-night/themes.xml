@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HealthScale" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/healthscale_dark_green</item>
+        <item name="colorOnPrimary">@color/healthscale_off_white</item>
+        <item name="colorSecondary">@color/healthscale_lime</item>
+        <item name="colorOnSecondary">@color/healthscale_ink</item>
+        <item name="colorSurface">@color/healthscale_dark_green</item>
+        <item name="colorOnSurface">@color/healthscale_off_white</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.HealthScale.Splash" parent="Base.Theme.HealthScale">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

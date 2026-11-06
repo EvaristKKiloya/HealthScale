@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="healthscale_dark_green">#12332B</color>
+    <color name="healthscale_lime">#CDEB6A</color>
+    <color name="healthscale_off_white">#F3F5F1</color>
+    <color name="healthscale_ink">#101C18</color>
+    <color name="healthscale_ring_track">#214A40</color>
+    <color name="bmi_underweight">#7AAFEF</color>
+    <color name="bmi_healthy">#39B184</color>
+    <color name="bmi_overweight">#F2B248</color>
+    <color name="bmi_obese">#E8645C</color>
+    <color name="nav_inactive">#B6C4BE</color>
+    <item name="splash_background" type="color">@color/healthscale_dark_green</item>
+    <item name="splash_ring_track" type="color">@color/healthscale_ring_track</item>
+    <item name="splash_ring_progress" type="color">@color/healthscale_lime</item>
+    <item name="splash_title" type="color">@color/healthscale_off_white</item>
+    <item name="splash_subtitle" type="color">@color/healthscale_off_white</item>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/bottom_navigation" android:layout_width="0dp" android:layout_height="64dp" android:background="@drawable/bg_bottom_navigation" android:gravity="center" android:orientation="horizontal" android:padding="6dp">
+    <LinearLayout android:id="@+id/nav_home" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:contentDescription="@null" android:src="@drawable/ic_home" app:tint="#B6C4BE" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Home" android:textColor="#B6C4BE" android:textSize="10sp" android:textStyle="bold" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/nav_history" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:contentDescription="@null" android:src="@drawable/ic_history" app:tint="#B6C4BE" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="History" android:textColor="#B6C4BE" android:textSize="10sp" android:textStyle="bold" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/nav_insights" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:contentDescription="@null" android:src="@drawable/ic_insights" app:tint="#B6C4BE" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Insights" android:textColor="#B6C4BE" android:textSize="10sp" android:textStyle="bold" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/nav_profile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_nav_selected" android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:contentDescription="@null" android:src="@drawable/ic_profile" app:tint="@color/healthscale_ink" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Profile" android:textColor="@color/healthscale_ink" android:textSize="10sp" android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
